@@ -357,7 +357,7 @@ The tables are linked by the column `canonical` (and the column `name`):
 
 ## Versions
 
-Each release has a tag `vMAJOR.MINOR.PATCH` and a GitHub release that carries the two files.
+Each release has a git tag `vMAJOR.MINOR.PATCH`. The files of a release can be downloaded from its tag (GitHub page "Tags").
 
 - **MAJOR** (the first number) goes up when an existing name moves to another note, or when a rule
   changes.
