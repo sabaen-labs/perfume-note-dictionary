@@ -8,7 +8,7 @@ It holds 2,522 note names, as they are found in English texts, sorted into 1,756
 For each name it also gives the reason why the name is in its note (or is a note of its own) and the
 sources that support that decision.
 
-Version 1.0.0, published by [SABAEN](https://sabaen.com/). The data is free to use
+Version 1.0.1, published by [SABAEN](https://sabaen.com/). The data is free to use
 under [CC BY 4.0](LICENSE).
 
 ## What this is
@@ -141,7 +141,7 @@ These rules say why a name belongs to its note.
 | Established synonym: a common, botanical or trade name of the same material | another accepted name: an everyday name, the scientific plant name, or a trade name | *orris* → iris |
 | Geographic origin or provenance of the same material | the name says where the material comes from | *Madagascar vanilla* → vanilla |
 | Cultivar, variety or colour of the same species | a variety of the same plant (a *cultivar* is a variety bred by growers) | *blood orange* → orange |
-| Grade or extraction form of the same material: oil, absolute, essence, extract, butter … | the name says how the scent was taken out of the plant | *vanilla absolute* → vanilla |
+| Grade or extraction form of the same material, such as an oil, absolute, essence, extract or butter | the name says how the scent was taken out of the plant | *vanilla absolute* → vanilla |
 | A word that does not change the note, such as 'notes', 'accord', or the plant part the material is normally made from | an extra word that adds nothing | *vanilla pod* → vanilla, *cedarwood* → cedar |
 | Marketing word on an accord or fantasy note, such as 'white', 'black', 'frosted', 'powdery' | a word for effect, not a different material | *white bergamot* → bergamot |
 | Species of a note that stands for the whole genus | the note covers a group of related plants (a *genus*), and this name is one plant (a *species*) of it | *Atlas cedar* → cedar |
@@ -155,8 +155,8 @@ notes. The field `reason` says why.
 | reason text | what it means | example |
 |---|---|---|
 | Another species or molecule, however similar the odour | another plant or another chemical, even if it smells alike | *lime* is apart from lemon |
-| Another part of the plant (flower, leaf, root …) | the same plant, but another part | *bergamot leaf* is apart from bergamot |
-| Processing that changes the odour (smoked, roasted, candied, cooked …) | the material was treated in a way that changes its smell | *candied lemon* is apart from lemon |
+| Another part of the plant, such as the flower, leaf or root | the same plant, but another part | *bergamot leaf* is apart from bergamot |
+| Processing that changes the odour, such as smoking, roasting, candying or cooking | the material was treated in a way that changes its smell | *candied lemon* is apart from lemon |
 | A general term and a specific member, or two general terms of different scope | one name is wide and the other is narrow, or both are wide but cover different things | *musk* is apart from animal notes |
 | Same plant, but traded as a separate material with a different odour | the same plant gives two materials that perfumers buy and use separately | *neroli* is apart from orange blossom |
 | An accord or concept that perfumery treats as its own category | perfumers treat it as a type of its own | *fougère accord* is apart from fern |
@@ -239,7 +239,7 @@ A shortened record:
     {"name": "white bergamot", "prevalence": 0.03, "rules": ["Marketing word on an accord or fantasy note, such as 'white', 'black', 'frosted', 'powdery'"], ...}
   ],
   "kept_apart": [
-    {"related_name": "bergamot leaf", "counts_as": "bergamot leaf", "reason": "Another part of the plant (flower, leaf, root …)"}
+    {"related_name": "bergamot leaf", "counts_as": "bergamot leaf", "reason": "Another part of the plant, such as the flower, leaf or root"}
   ]
 }
 ```
@@ -367,6 +367,7 @@ Each release has a git tag `vMAJOR.MINOR.PATCH`. The files of a release can be d
 
 | version | date | changes |
 |---|---|---|
+| 1.0.1 | 2026-12-03 | Three rule texts reworded as full phrases, without "…"; no name changes its note |
 | 1.0.0 | 2026-12-03 | First public release: 1,756 canonical notes, 2,522 names |
 
 ## Accuracy, updates and corrections
@@ -380,7 +381,7 @@ a source that supports it. Accepted changes appear in the next release.
 
 ## How to cite
 
-> SABAEN (2026). *Perfume note dictionary*, version 1.0.0.
+> SABAEN (2026). *Perfume note dictionary*, version 1.0.1.
 > https://github.com/sabaen-labs/perfume-note-dictionary
 
 ## Licence
