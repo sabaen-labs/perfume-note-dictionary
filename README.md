@@ -8,7 +8,7 @@ It holds 2,522 note names, as they are found in English texts, sorted into 1,756
 For each name it also gives the reason why the name is in its note (or is a note of its own) and the
 sources that support that decision.
 
-Version 1.0.1, published by [SABAEN](https://sabaen.com/). The data is free to use
+Version 1.1.0, published by [SABAEN](https://sabaen.com/). The data is free to use
 under [CC BY 4.0](LICENSE).
 
 ## What this is
@@ -361,12 +361,14 @@ Each release has a git tag `vMAJOR.MINOR.PATCH`. The files of a release can be d
 
 - **MAJOR** (the first number) goes up when an existing name moves to another note, or when a rule
   changes.
-- **MINOR** (the second number) goes up when new names are added and no existing name moves.
-- **PATCH** (the third number) goes up when only texts or sources change and every name stays in
-  its note.
+- **MINOR** (the second number) goes up when new names are added, or when texts are revised across
+  the whole dictionary, and no existing name moves.
+- **PATCH** (the third number) goes up when single texts or sources are corrected and every name stays
+  in its note.
 
 | version | date | changes |
 |---|---|---|
+| 1.1.0 | 2026-12-04 | The explanation texts no longer name the reference sites; the references stay in `sources` |
 | 1.0.1 | 2026-12-03 | Three rule texts reworded as full phrases, without "…"; no name changes its note |
 | 1.0.0 | 2026-12-03 | First public release: 1,756 canonical notes, 2,522 names |
 
@@ -381,7 +383,7 @@ a source that supports it. Accepted changes appear in the next release.
 
 ## How to cite
 
-> SABAEN (2026). *Perfume note dictionary*, version 1.0.1.
+> SABAEN (2026). *Perfume note dictionary*, version 1.1.0.
 > https://github.com/sabaen-labs/perfume-note-dictionary
 
 ## Licence
